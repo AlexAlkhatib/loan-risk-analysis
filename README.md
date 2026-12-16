@@ -123,11 +123,18 @@ Quatre visuels regroupés :
 ## 📂 Structure du projet
 
 ```
-loan_risk_analysis/
- ├── loandataset.xlsx
- ├── customer_data.csv
- ├── loan_analysis.py
- ├── README.md
+loan-risk-analysis/
+├── LICENSE
+├── README.md
+├── data/
+│   ├── customer_data.csv
+│   └── loandataset.xlsx
+├── loananalysis.ipynb
+├── loananalysis.pdf
+└── streamlit/
+    ├── app.py
+    └── requirements.txt
+
 ```
 
 
